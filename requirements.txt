@@ -1,0 +1,4 @@
+Telethon>=1.44,<2.0
+python-telegram-bot>=21,<23
+colorama>=0.4.6
+tqdm>=4.66
